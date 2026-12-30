@@ -1,0 +1,45 @@
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.cache/
+*.log
+.DS_Store
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+secrets/
+credentials.json
+
+# Private data and course materials
+data/
+*.zip
+*.tar.gz
+*.pdf
+*.pptx
+*.docx
+*.csv
+*.csv.gz
+*.parquet
+*.xlsx
+*.jsonl
+
+# Saved models, downloaded weights and inference cache
+.huggingface/
+huggingface/
+checkpoints/
+models/
+*.safetensors
+*.bin
+*.pt
+*.pkl
+*.joblib
+*.npy
+*.npz
